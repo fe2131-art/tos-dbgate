@@ -1,0 +1,137 @@
+# ============================================================
+# Multilingual file for the DbGate TOS 7 Docker application.
+# File name MUST be: dbgate.lang
+# 26 languages per guide 8.5.1. Sections not translated are filled
+# with the English text (allowed by guide 9.2 / 8.5.3).
+# __PUBLISHER__ is replaced by tos_pipeline.py at build time.
+# ============================================================
+
+[zh-cn]
+name = "DbGate"
+auth = "__PUBLISHER__"
+descript = "DbGate 是运行在您的 TerraMaster NAS 上的数据库客户端和 SQL 编辑器，全部在单个容器内。基于官方 dbgate/dbgate Community 容器镜像打包（GPL-3.0）。它是客户端而非数据库服务器：您需要自己的数据库服务器（MySQL、PostgreSQL、SQLite 等）来连接。保存的连接和脚本保存在应用数据文件夹中。使用 admin 登录，密码在首次启动时生成并保存为应用数据文件夹中的 .password 文件；编辑该文件并重启即可更改密码。它使用明文 HTTP 并处理您的数据库凭据，请仅在可信局域网中使用，切勿暴露到互联网。首次下载约 158 MB。"
+
+[zh-hk]
+name = "DbGate"
+auth = "__PUBLISHER__"
+descript = "DbGate 是運行在您的 TerraMaster NAS 上的資料庫用戶端和 SQL 編輯器，全部在單個容器內。基於官方 dbgate/dbgate Community 容器映像打包（GPL-3.0）。它是用戶端而非資料庫伺服器：您需要自己的資料庫伺服器（MySQL、PostgreSQL、SQLite 等）來連接。保存的連接和指令碼保存在應用程式資料夾中。使用 admin 登入，密碼在首次啟動時生成並保存為應用程式資料夾中的 .password 檔案；編輯該檔案並重新啟動即可更改密碼。它使用明文 HTTP 並處理您的資料庫憑據，請僅在可信區域網路中使用，切勿暴露到網際網路。首次下載約 158 MB。"
+
+[en-us]
+name = "DbGate"
+auth = "__PUBLISHER__"
+descript = "DbGate is a database client and SQL editor on your TerraMaster NAS, in a single container. Packaged from the official dbgate/dbgate Community container image (GPL-3.0). It is a client, not a database server: you need your own database server (MySQL, PostgreSQL, SQLite and others) to connect to. Saved connections and scripts stay in the app data folder. Sign in as admin with the password generated on first start and saved as .password in the app data folder; edit that file and restart to change it. It serves plain HTTP and handles your database credentials, so use it only on a trusted LAN and never expose it to the internet. First download about 158 MB."
+
+[ko-kr]
+name = "DbGate"
+auth = "__PUBLISHER__"
+descript = "DbGate는 TerraMaster NAS에서 단일 컨테이너로 실행되는 데이터베이스 클라이언트이자 SQL 편집기입니다. 공식 dbgate/dbgate Community 컨테이너 이미지(GPL-3.0)로 패키징되었습니다. 데이터베이스 서버가 아닌 클라이언트이므로 연결할 자체 데이터베이스 서버(MySQL, PostgreSQL, SQLite 등)가 필요합니다. 저장된 연결과 스크립트는 앱 데이터 폴더에 보관됩니다. admin으로 로그인하며, 비밀번호는 첫 시작 시 생성되어 앱 데이터 폴더의 .password 파일에 저장됩니다. 해당 파일을 편집하고 다시 시작하면 비밀번호를 변경할 수 있습니다. 평문 HTTP로 제공되며 데이터베이스 자격 증명을 다루므로 신뢰할 수 있는 LAN에서만 사용하고 인터넷에 노출하지 마십시오. 첫 다운로드는 약 158 MB입니다."
+
+[ja-jp]
+name = "DbGate"
+auth = "__PUBLISHER__"
+descript = "DbGate は TerraMaster NAS 上の単一コンテナで動くデータベースクライアント兼 SQL エディタです。公式 dbgate/dbgate Community コンテナイメージ（GPL-3.0）でパッケージングされています。データベースサーバではなくクライアントのため、接続先のデータベースサーバ（MySQL、PostgreSQL、SQLite など）が別途必要です。保存した接続とスクリプトはアプリのデータフォルダに保存されます。ログインは admin で、パスワードは初回起動時に生成されアプリのデータフォルダの .password ファイルに保存されます。そのファイルを編集して再起動すればパスワードを変更できます。平文 HTTP で提供され、データベースの認証情報を扱うため、信頼できる LAN 内でのみ使用し、インターネットに公開しないでください。初回ダウンロードは約 158 MB です。"
+
+[de-de]
+name = "DbGate"
+auth = "__PUBLISHER__"
+descript = "DbGate ist ein Datenbank-Client und SQL-Editor auf Ihrem TerraMaster NAS in einem einzigen Container. Gepackt aus dem offiziellen dbgate/dbgate Community-Container-Image (GPL-3.0). Es ist ein Client, kein Datenbankserver: Sie brauchen einen eigenen Datenbankserver (MySQL, PostgreSQL, SQLite und andere), zu dem Sie sich verbinden. Gespeicherte Verbindungen und Skripte bleiben im App-Datenordner. Melden Sie sich als admin mit dem Passwort an, das beim ersten Start erzeugt und als .password im App-Datenordner gespeichert wird; bearbeiten Sie diese Datei und starten Sie neu, um es zu ändern. Es läuft über unverschlüsseltes HTTP und verarbeitet Ihre Datenbank-Zugangsdaten: nur im vertrauenswürdigen LAN verwenden, niemals dem Internet aussetzen. Erster Download etwa 158 MB."
+
+[fr-fr]
+name = "DbGate"
+auth = "__PUBLISHER__"
+descript = "DbGate est un client de base de données et un éditeur SQL sur votre NAS TerraMaster, dans un seul conteneur. Packagé à partir de l'image de conteneur officielle dbgate/dbgate Community (GPL-3.0). C'est un client, pas un serveur de base de données : il vous faut votre propre serveur de base de données (MySQL, PostgreSQL, SQLite et autres) auquel vous connecter. Les connexions et scripts enregistrés restent dans le dossier de données de l'application. Connectez-vous en tant qu'admin avec le mot de passe généré au premier démarrage et enregistré sous le nom .password dans le dossier de données ; modifiez ce fichier et redémarrez pour le changer. En HTTP en clair, il manipule vos identifiants de base de données : réseau local de confiance uniquement, ne l'exposez jamais à Internet. Premier téléchargement d'environ 158 Mo."
+
+[it-it]
+name = "DbGate"
+auth = "__PUBLISHER__"
+descript = "DbGate è un client per database ed editor SQL sul tuo NAS TerraMaster, in un singolo container. Pacchettizzato dall'immagine container ufficiale dbgate/dbgate Community (GPL-3.0). È un client, non un server di database: ti serve un tuo server di database (MySQL, PostgreSQL, SQLite e altri) a cui connetterti. Connessioni e script salvati restano nella cartella dati dell'app. Accedi come admin con la password generata al primo avvio e salvata come .password nella cartella dati dell'app; modifica quel file e riavvia per cambiarla. Usa HTTP in chiaro e gestisce le tue credenziali del database: solo LAN fidata, non esporlo mai a Internet. Primo download circa 158 MB."
+
+[es-es]
+name = "DbGate"
+auth = "__PUBLISHER__"
+descript = "DbGate es un cliente de bases de datos y editor SQL en tu NAS TerraMaster, en un solo contenedor. Empaquetado desde la imagen de contenedor oficial dbgate/dbgate Community (GPL-3.0). Es un cliente, no un servidor de bases de datos: necesitas tu propio servidor de bases de datos (MySQL, PostgreSQL, SQLite y otros) al que conectarte. Las conexiones y scripts guardados se quedan en la carpeta de datos de la app. Inicia sesión como admin con la contraseña generada en el primer inicio y guardada como .password en la carpeta de datos de la app; edita ese archivo y reinicia para cambiarla. Usa HTTP sin cifrar y maneja tus credenciales de base de datos: solo en una LAN de confianza, nunca lo expongas a Internet. Primera descarga de unos 158 MB."
+
+[hu-hu]
+name = "DbGate"
+auth = "__PUBLISHER__"
+descript = "A DbGate egy adatbázis-kliens és SQL-szerkesztő a TerraMaster NAS-án, egyetlen konténerben. A hivatalos dbgate/dbgate Community konténerképből csomagolva (GPL-3.0). Kliens, nem adatbázis-kiszolgáló: saját adatbázis-kiszolgálóra (MySQL, PostgreSQL, SQLite és mások) van szüksége, amelyhez csatlakozhat. A mentett kapcsolatok és szkriptek az alkalmazás adatmappájában maradnak. Jelentkezzen be adminként az első indításkor generált, az alkalmazás adatmappájában .password néven mentett jelszóval; a fájl szerkesztésével és újraindítással módosíthatja. Titkosítatlan HTTP-t használ és az adatbázis-hitelesítő adatait kezeli: csak megbízható LAN-on használja, soha ne tegye ki az internetnek. Az első letöltés körülbelül 158 MB."
+
+[pl-pl]
+name = "DbGate"
+auth = "__PUBLISHER__"
+descript = "DbGate to klient baz danych i edytor SQL na Twoim NAS TerraMaster, w jednym kontenerze. Spakowano z oficjalnego obrazu kontenera dbgate/dbgate Community (GPL-3.0). To klient, a nie serwer bazy danych: potrzebujesz własnego serwera bazy danych (MySQL, PostgreSQL, SQLite i inne), z którym się połączysz. Zapisane połączenia i skrypty pozostają w folderze danych aplikacji. Zaloguj się jako admin hasłem wygenerowanym przy pierwszym uruchomieniu i zapisanym jako .password w folderze danych aplikacji; edytuj ten plik i uruchom ponownie, aby je zmienić. Działa przez niezaszyfrowane HTTP i obsługuje Twoje dane logowania do bazy danych: tylko zaufana sieć LAN, nigdy nie wystawiaj go do internetu. Pierwsze pobranie około 158 MB."
+
+[tr-tr]
+name = "DbGate"
+auth = "__PUBLISHER__"
+descript = "DbGate, TerraMaster NAS'ınızda tek bir kapsayıcıda çalışan bir veritabanı istemcisi ve SQL düzenleyicisidir. Resmi dbgate/dbgate Community kapsayıcı görüntüsünden paketlenmiştir (GPL-3.0). Bir veritabanı sunucusu değil, istemcidir: bağlanmak için kendi veritabanı sunucunuza (MySQL, PostgreSQL, SQLite ve diğerleri) ihtiyacınız vardır. Kaydedilen bağlantılar ve betikler uygulama veri klasöründe kalır. İlk başlatmada oluşturulan ve uygulama veri klasöründe .password olarak kaydedilen parolayla admin olarak oturum açın; değiştirmek için bu dosyayı düzenleyip yeniden başlatın. Düz HTTP kullanır ve veritabanı kimlik bilgilerinizi işler: yalnızca güvenilir bir LAN'da kullanın, asla internete açmayın. İlk indirme yaklaşık 158 MB."
+
+[ru-ru]
+name = "DbGate"
+auth = "__PUBLISHER__"
+descript = "DbGate — клиент баз данных и редактор SQL на вашем NAS TerraMaster в одном контейнере. Упаковано из официального образа контейнера dbgate/dbgate Community (GPL-3.0). Это клиент, а не сервер баз данных: вам нужен собственный сервер баз данных (MySQL, PostgreSQL, SQLite и другие) для подключения. Сохранённые подключения и скрипты остаются в папке данных приложения. Войдите как admin с паролем, сгенерированным при первом запуске и сохранённым как .password в папке данных приложения; отредактируйте этот файл и перезапустите, чтобы изменить пароль. Работает по незашифрованному HTTP и обрабатывает ваши учётные данные баз данных: только доверенная локальная сеть, никогда не открывайте доступ из интернета. Первая загрузка около 158 МБ."
+
+[pt-pt]
+name = "DbGate"
+auth = "__PUBLISHER__"
+descript = "O DbGate é um cliente de bases de dados e editor SQL no seu NAS TerraMaster, num único contentor. Empacotado a partir da imagem de contentor oficial dbgate/dbgate Community (GPL-3.0). É um cliente, não um servidor de bases de dados: precisa do seu próprio servidor de bases de dados (MySQL, PostgreSQL, SQLite e outros) ao qual se ligar. As ligações e scripts guardados ficam na pasta de dados da aplicação. Inicie sessão como admin com a palavra-passe gerada no primeiro arranque e guardada como .password na pasta de dados da aplicação; edite esse ficheiro e reinicie para a alterar. Usa HTTP simples e trata as suas credenciais de base de dados: apenas numa LAN de confiança, nunca o exponha à Internet. Primeira transferência de cerca de 158 MB."
+
+[cs-cz]
+name = "DbGate"
+auth = "__PUBLISHER__"
+descript = "DbGate je databázový klient a editor SQL na vašem NAS TerraMaster v jediném kontejneru. Zabaleno z oficiálního obrazu kontejneru dbgate/dbgate Community (GPL-3.0). Je to klient, nikoli databázový server: potřebujete vlastní databázový server (MySQL, PostgreSQL, SQLite a další), ke kterému se připojíte. Uložená připojení a skripty zůstávají ve složce dat aplikace. Přihlaste se jako admin heslem vygenerovaným při prvním spuštění a uloženým jako .password ve složce dat aplikace; úpravou tohoto souboru a restartem heslo změníte. Používá nešifrované HTTP a zpracovává vaše databázové přihlašovací údaje: pouze důvěryhodná síť LAN, nikdy jej nevystavujte internetu. První stažení přibližně 158 MB."
+
+[da-dk]
+name = "DbGate"
+auth = "__PUBLISHER__"
+descript = "DbGate er en databaseklient og SQL-editor på din TerraMaster NAS i en enkelt container. Pakket fra det officielle dbgate/dbgate Community-containerimage (GPL-3.0). Det er en klient, ikke en databaseserver: du skal bruge din egen databaseserver (MySQL, PostgreSQL, SQLite og andre) at oprette forbindelse til. Gemte forbindelser og scripts bliver i appens datamappe. Log ind som admin med adgangskoden, der genereres ved første start og gemmes som .password i appens datamappe; rediger filen og genstart for at ændre den. Den bruger ukrypteret HTTP og håndterer dine databaseoplysninger: kun på et betroet LAN, udsæt den aldrig for internettet. Første download ca. 158 MB."
+
+[nl-nl]
+name = "DbGate"
+auth = "__PUBLISHER__"
+descript = "DbGate is een databaseclient en SQL-editor op uw TerraMaster NAS, in één container. Verpakt vanuit de officiële dbgate/dbgate Community-containerimage (GPL-3.0). Het is een client, geen databaseserver: u hebt uw eigen databaseserver nodig (MySQL, PostgreSQL, SQLite en andere) om verbinding mee te maken. Opgeslagen verbindingen en scripts blijven in de app-datamap. Log in als admin met het wachtwoord dat bij de eerste start wordt gegenereerd en als .password in de app-datamap wordt opgeslagen; bewerk dat bestand en herstart om het te wijzigen. Het gebruikt onversleutelde HTTP en verwerkt uw database-inloggegevens: alleen op een vertrouwd LAN, stel het nooit bloot aan internet. Eerste download ongeveer 158 MB."
+
+[nb-no]
+name = "DbGate"
+auth = "__PUBLISHER__"
+descript = "DbGate er en databaseklient og SQL-editor på din TerraMaster NAS i én enkelt container. Pakket fra det offisielle dbgate/dbgate Community-containerbildet (GPL-3.0). Det er en klient, ikke en databaseserver: du trenger din egen databaseserver (MySQL, PostgreSQL, SQLite og andre) å koble til. Lagrede tilkoblinger og skript blir i appens datamappe. Logg inn som admin med passordet som genereres ved første oppstart og lagres som .password i appens datamappe; rediger filen og start på nytt for å endre det. Den bruker ukryptert HTTP og håndterer databaselegitimasjonen din: kun på et pålitelig LAN, aldri eksponer den for internett. Første nedlasting ca. 158 MB."
+
+[sv-se]
+name = "DbGate"
+auth = "__PUBLISHER__"
+descript = "DbGate är en databasklient och SQL-redigerare på din TerraMaster NAS i en enda container. Paketerad från den officiella dbgate/dbgate Community-containerbilden (GPL-3.0). Det är en klient, inte en databasserver: du behöver din egen databasserver (MySQL, PostgreSQL, SQLite med flera) att ansluta till. Sparade anslutningar och skript stannar i appens datamapp. Logga in som admin med lösenordet som genereras vid första start och sparas som .password i appens datamapp; redigera filen och starta om för att ändra det. Den använder okrypterad HTTP och hanterar dina databasuppgifter: endast på ett betrott LAN, exponera den aldrig mot internet. Första nedladdningen cirka 158 MB."
+
+[el-gr]
+name = "DbGate"
+auth = "__PUBLISHER__"
+descript = "Το DbGate είναι πελάτης βάσεων δεδομένων και επεξεργαστής SQL στο NAS TerraMaster σας, σε ένα μόνο κοντέινερ. Συσκευασμένο από την επίσημη εικόνα κοντέινερ dbgate/dbgate Community (GPL-3.0). Είναι πελάτης, όχι διακομιστής βάσεων δεδομένων: χρειάζεστε τον δικό σας διακομιστή βάσεων δεδομένων (MySQL, PostgreSQL, SQLite και άλλα) για να συνδεθείτε. Οι αποθηκευμένες συνδέσεις και τα σενάρια παραμένουν στον φάκελο δεδομένων της εφαρμογής. Συνδεθείτε ως admin με τον κωδικό που δημιουργείται στην πρώτη εκκίνηση και αποθηκεύεται ως .password στον φάκελο δεδομένων της εφαρμογής· επεξεργαστείτε αυτό το αρχείο και επανεκκινήστε για να τον αλλάξετε. Χρησιμοποιεί απλό HTTP και χειρίζεται τα διαπιστευτήρια της βάσης δεδομένων σας: μόνο σε αξιόπιστο LAN, μην το εκθέτετε ποτέ στο διαδίκτυο. Πρώτη λήψη περίπου 158 MB."
+
+[ro-ro]
+name = "DbGate"
+auth = "__PUBLISHER__"
+descript = "DbGate este un client de baze de date și editor SQL pe NAS-ul dvs. TerraMaster, într-un singur container. Ambalat din imaginea oficială de container dbgate/dbgate Community (GPL-3.0). Este un client, nu un server de baze de date: aveți nevoie de propriul server de baze de date (MySQL, PostgreSQL, SQLite și altele) la care să vă conectați. Conexiunile și scripturile salvate rămân în folderul de date al aplicației. Conectați-vă ca admin cu parola generată la prima pornire și salvată ca .password în folderul de date al aplicației; editați acel fișier și reporniți pentru a o schimba. Folosește HTTP necriptat și gestionează credențialele bazei dvs. de date: doar într-o rețea LAN de încredere, nu îl expuneți niciodată la internet. Prima descărcare aproximativ 158 MB."
+
+[th-th]
+name = "DbGate"
+auth = "__PUBLISHER__"
+descript = "DbGate เป็นไคลเอนต์ฐานข้อมูลและตัวแก้ไข SQL บน TerraMaster NAS ของคุณในคอนเทนเนอร์เดียว บรรจุจากอิมเมจคอนเทนเนอร์ dbgate/dbgate Community อย่างเป็นทางการ (GPL-3.0) เป็นไคลเอนต์ ไม่ใช่เซิร์ฟเวอร์ฐานข้อมูล คุณต้องมีเซิร์ฟเวอร์ฐานข้อมูลของคุณเอง (MySQL, PostgreSQL, SQLite และอื่น ๆ) เพื่อเชื่อมต่อ การเชื่อมต่อและสคริปต์ที่บันทึกไว้จะอยู่ในโฟลเดอร์ข้อมูลของแอป เข้าสู่ระบบในชื่อ admin ด้วยรหัสผ่านที่สร้างเมื่อเริ่มต้นครั้งแรกและบันทึกเป็น .password ในโฟลเดอร์ข้อมูลของแอป แก้ไขไฟล์นั้นแล้วเริ่มใหม่เพื่อเปลี่ยนรหัสผ่าน ใช้ HTTP แบบธรรมดาและจัดการข้อมูลประจำตัวฐานข้อมูลของคุณ ใช้เฉพาะใน LAN ที่เชื่อถือได้เท่านั้น และอย่าเปิดเผยสู่อินเทอร์เน็ต ดาวน์โหลดครั้งแรกประมาณ 158 MB"
+
+[vi-vn]
+name = "DbGate"
+auth = "__PUBLISHER__"
+descript = "DbGate là ứng dụng khách cơ sở dữ liệu và trình soạn thảo SQL trên NAS TerraMaster của bạn, trong một vùng chứa duy nhất. Được đóng gói từ hình ảnh vùng chứa dbgate/dbgate Community chính thức (GPL-3.0). Đây là ứng dụng khách, không phải máy chủ cơ sở dữ liệu: bạn cần máy chủ cơ sở dữ liệu của riêng mình (MySQL, PostgreSQL, SQLite và các loại khác) để kết nối. Các kết nối và tập lệnh đã lưu nằm trong thư mục dữ liệu của ứng dụng. Đăng nhập với tên admin bằng mật khẩu được tạo khi khởi động lần đầu và lưu dưới tên .password trong thư mục dữ liệu của ứng dụng; chỉnh sửa tệp đó và khởi động lại để thay đổi. Ứng dụng dùng HTTP thuần và xử lý thông tin đăng nhập cơ sở dữ liệu của bạn: chỉ dùng trong LAN tin cậy, không bao giờ để lộ ra internet. Tải xuống lần đầu khoảng 158 MB."
+
+[id-id]
+name = "DbGate"
+auth = "__PUBLISHER__"
+descript = "DbGate adalah klien basis data dan editor SQL di NAS TerraMaster Anda, dalam satu kontainer. Dikemas dari citra kontainer resmi dbgate/dbgate Community (GPL-3.0). Ini adalah klien, bukan server basis data: Anda memerlukan server basis data sendiri (MySQL, PostgreSQL, SQLite, dan lainnya) untuk terhubung. Koneksi dan skrip yang disimpan tetap berada di folder data aplikasi. Masuk sebagai admin dengan kata sandi yang dibuat saat pertama kali dimulai dan disimpan sebagai .password di folder data aplikasi; edit berkas tersebut dan mulai ulang untuk mengubahnya. Menggunakan HTTP biasa dan menangani kredensial basis data Anda: hanya di LAN tepercaya, jangan pernah mengeksposnya ke internet. Unduhan pertama sekitar 158 MB."
+
+[ar-sa]
+name = "DbGate"
+auth = "__PUBLISHER__"
+descript = "DbGate هو عميل قواعد بيانات ومحرر SQL على جهاز TerraMaster NAS الخاص بك، في حاوية واحدة. مُعبأ من صورة حاوية dbgate/dbgate Community الرسمية (GPL-3.0). إنه عميل وليس خادم قواعد بيانات: تحتاج إلى خادم قواعد بيانات خاص بك (MySQL وPostgreSQL وSQLite وغيرها) للاتصال به. تبقى الاتصالات والنصوص المحفوظة في مجلد بيانات التطبيق. سجّل الدخول باسم admin بكلمة المرور التي تُنشأ عند أول تشغيل وتُحفظ باسم .password في مجلد بيانات التطبيق؛ عدّل ذلك الملف وأعد التشغيل لتغييرها. يستخدم HTTP عاديًا ويتعامل مع بيانات اعتماد قاعدة البيانات الخاصة بك: استخدمه فقط على شبكة محلية موثوقة ولا تعرّضه للإنترنت أبدًا. التنزيل الأول حوالي 158 MB."
+
+[he-il]
+name = "DbGate"
+auth = "__PUBLISHER__"
+descript = "DbGate הוא לקוח מסדי נתונים ועורך SQL על ה-NAS TerraMaster שלך, במכולה אחת. ארוז מתמונת המכולה הרשמית dbgate/dbgate Community (GPL-3.0). זהו לקוח, לא שרת מסדי נתונים: אתה זקוק לשרת מסדי נתונים משלך (MySQL, PostgreSQL, SQLite ואחרים) כדי להתחבר אליו. חיבורים וסקריפטים שמורים נשארים בתיקיית הנתונים של האפליקציה. התחבר בשם admin עם הסיסמה שנוצרת בהפעלה הראשונה ונשמרת בשם .password בתיקיית הנתונים של האפליקציה; ערוך את הקובץ והפעל מחדש כדי לשנות אותה. הוא משתמש ב-HTTP רגיל ומטפל בפרטי הכניסה למסד הנתונים שלך: רק ברשת LAN מהימנה, לעולם אל תחשוף אותו לאינטרנט. הורדה ראשונה כ-158 MB."

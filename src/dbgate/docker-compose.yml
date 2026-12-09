@@ -1,0 +1,82 @@
+version: "3.8"
+
+services:
+  __APP_ID__:
+    # Official DbGate Community image (dbgate/dbgate
+    # on Docker Hub; the official documentation names
+    # it as the Community edition image, Premium is a
+    # separate dbgate/dbgate-premium image and is not
+    # included here), version-pinned to 7.3.7-alpine
+    # for amd64 and arm64 (verified from the registry
+    # manifest list; the rolling alpine tag resolves
+    # to the identical index digest), not latest.
+    image: dbgate/dbgate:7.3.7-alpine
+    container_name: __APP_ID__
+    restart: unless-stopped
+    volumes:
+      # /root/.dbgate holds saved connections, scripts
+      # and settings, plus the generated login
+      # password file (.password, see the command
+      # below). Mounting the TOS data folder keeps
+      # them across restarts and upgrades. An empty
+      # folder is safe: DbGate creates its files on
+      # first start (verified live). DbGate is a
+      # database client, not a database server: a
+      # database server of your own (MySQL,
+      # PostgreSQL, SQLite and others) is needed to
+      # connect to (see the .lang).
+      - /Volume1/DockerAppData/__APP_ID__/data:/root/.dbgate
+    # Web UI / API port only (3000 inside the
+    # container): the database client UI and its API
+    # are served from this one port.
+    ports:
+      - "18172:3000"
+    environment:
+      - TZ=${TZ:-Asia/Shanghai}
+      # Single-user login name. The matching PASSWORD
+      # is generated per installation by the command
+      # below; without LOGIN/PASSWORD DbGate would
+      # serve with no authentication at all.
+      - LOGIN=admin
+      # Anonymous usage analytics off for all users
+      # (upstream default is opt-in consent; pinned
+      # off here so nothing is sent).
+      - USAGE_ANALYTICS=false
+    # DbGate has no first-run wizard to set a login:
+    # access is controlled by the LOGIN/PASSWORD
+    # environment variables, and leaving them unset
+    # would leave the app unauthenticated. Shipping
+    # a fixed password would ship a known secret, so
+    # this command generates a random password on
+    # first start, saves it as .password in the TOS
+    # data folder (mode 600) and exports it as
+    # PASSWORD; on later starts it reuses that file,
+    # so editing .password and restarting changes
+    # the login password. No credential is packaged.
+    # It then execs the image's own entrypoint
+    # script unchanged.
+    command: ["sh", "-c", "if [ ! -s /root/.dbgate/.password ]; then head -c 18 /dev/urandom | od -An -tx1 | tr -d ' \\n' > /root/.dbgate/.password && chmod 600 /root/.dbgate/.password; fi; PASSWORD=$(cat /root/.dbgate/.password) exec /home/dbgate-docker/entrypoint.sh"]
+    # The connection is plain HTTP and DbGate handles
+    # your database credentials and query results, so
+    # use it only on a trusted LAN and never expose
+    # it to the internet (see the .lang, disclosed in
+    # all 26 languages).
+    healthcheck:
+      # The image ships no HEALTHCHECK, so the
+      # compose probes / with the image's busybox
+      # wget (Alpine-based image, verified live); /
+      # answers 200 once the server is up, before any
+      # login. Proxy variables are unset first so the
+      # probe always goes directly to loopback.
+      # Verified live: exit 0 against the running
+      # server, exit 1 against a wrong port.
+      test: ["CMD-SHELL", "unset http_proxy https_proxy HTTP_PROXY HTTPS_PROXY; wget -q -O /dev/null http://127.0.0.1:3000/ || exit 1"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 30s
+
+x-app-meta:
+  web:
+    port: 18172
+    protocol: http
