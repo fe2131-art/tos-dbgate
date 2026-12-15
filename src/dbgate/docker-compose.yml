@@ -13,18 +13,24 @@ services:
     image: dbgate/dbgate:7.3.7-alpine
     container_name: __APP_ID__
     restart: unless-stopped
+    # V1 fix 2026-12-14: the image declares no User.
+    # Runs as 1000:1000; the TOS installer chowns the
+    # mounted data folder (/root/.dbgate) to this user.
+    # Boot check must confirm the image entrypoint
+    # needs no writes outside the mounted folder.
+    user: "1000:1000"
+    # /root/.dbgate holds saved connections, scripts
+    # and settings, plus the generated login
+    # password file (.password, see the command
+    # below). Mounting the TOS data folder keeps
+    # them across restarts and upgrades. An empty
+    # folder is safe: DbGate creates its files on
+    # first start (verified live). DbGate is a
+    # database client, not a database server: a
+    # database server of your own (MySQL,
+    # PostgreSQL, SQLite and others) is needed to
+    # connect to (see the .lang).
     volumes:
-      # /root/.dbgate holds saved connections, scripts
-      # and settings, plus the generated login
-      # password file (.password, see the command
-      # below). Mounting the TOS data folder keeps
-      # them across restarts and upgrades. An empty
-      # folder is safe: DbGate creates its files on
-      # first start (verified live). DbGate is a
-      # database client, not a database server: a
-      # database server of your own (MySQL,
-      # PostgreSQL, SQLite and others) is needed to
-      # connect to (see the .lang).
       - /Volume1/DockerAppData/__APP_ID__/data:/root/.dbgate
     # Web UI / API port only (3000 inside the
     # container): the database client UI and its API
@@ -42,6 +48,15 @@ services:
       # (upstream default is opt-in consent; pinned
       # off here so nothing is sent).
       - USAGE_ANALYTICS=false
+      # V1 fix 2026-12-15: DbGate resolves its data
+      # directory from WORKSPACE_DIR, else from the
+      # user's home directory. As uid 1000 the home
+      # is /home/node (root-owned, not writable), so
+      # without this the server crashes at startup
+      # with EACCES in ensureDirectory(). Pointing
+      # it at the mounted TOS data folder keeps all
+      # settings, connections and files persisted.
+      - WORKSPACE_DIR=/root/.dbgate
     # DbGate has no first-run wizard to set a login:
     # access is controlled by the LOGIN/PASSWORD
     # environment variables, and leaving them unset
